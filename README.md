@@ -1,7 +1,9 @@
 # SilentZone 🤫📱
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dn-sandeeep/Silent-Zone/main/assets/silent_zone_app_icon_1775393820851.png" width="180" alt="SilentZone Icon">
+
+  <img width="100" height="100" alt="logo1" src="https://github.com/user-attachments/assets/253fba26-df78-48d7-a00a-1b85bc53ea52" />
+
   <br>
   <b>Intelligent Ringer Automation for a Quieter, Meticulous Life.</b>
   <br>
@@ -38,16 +40,10 @@ Define physical zones where silence is mandatory.
 - **Background Transitions**: Powered by the **Google Play Services Geofencing API**, SilentZone triggers mode changes even when the app is killed or the device is in your pocket.
 - **Fused Location Provider**: Leverages high-accuracy location data with optimized battery algorithms.
 
-### 📅 3. Meeting Mode (Context Engine)
-Your calendar is the master of your ringer.
-- **Calendar Observer**: Automatically silences the phone if your Google Calendar shows a "Busy" event.
-- **Smart SMS Auto-Reply**: Optionally send an automated text message to callers while you are in a meeting.
-- **Zero Configuration**: Once enabled, it works silently in the background, syncing with your primary calendar.
-
-### 📞 4. Emergency Whitelist (Dynamic Bypass)
+### 📞 4. Emergency Contacts (Dynamic Bypass)
 Never miss what truly matters.
 - **Priority Contacts**: Add family or emergency contacts to your "Important List."
-- **Call Interception**: Uses a `BroadcastReceiver` to monitor incoming `PHONE_STATE`. If a whitelisted number calls, SilentZone temporarily overrides system silence to let the call ring through.
+- **Call Interception**: Uses a `BroadcastReceiver` to monitor incoming `PHONE_STATE`. If an emergency number call, SilentZone temporarily overrides system silence to let the call ring through.
 
 ---
 
@@ -106,19 +102,6 @@ SilentZone requires the following for its automation:
 
 ---
 
-## 🚀 Roadmap & Future Plans
-
-SilentZone aims to go beyond basic automation. We are planning to implement several "Agentic" features to make the app a true personal assistant:
-
-- **📡 WiFi Proximity (Signal-Based)**: Trigger silent mode as soon as an office/university WiFi signal is detected, *before* your device actually connects.
-- **🔊 Adaptive Smart Volume**: Use the device's microphone to sense ambient noise levels. Automatically increase ring volume in loud environments and soften it in quiet libraries.
-- **✉️ NLP Notification Filtering**: Local AI analysis of notification content. Silence everything except messages containing "Urgent", "OTP", or "Emergency".
-- **🎒 Pocket-Aware Haptics**: Detect if the phone is in a bag or pocket using proximity and light sensors. Switch to high-intensity "Burst Vibration" to ensure calls aren't missed.
-- **🎬 App-Based Silence (Theater Mode)**: Automatically mute media volume when specific entertainment apps (YouTube, Netflix) are opened in public environments.
-- **🚪 Exit Confirmation**: When leaving a "Silent Zone," the app will ask for confirmation before restoring the volume to prevent embarrassing loud-ring moments.
-- **🚆 Commute Intelligence**: Motion-based social media muting. If traveling at high speeds, social notifications are muted to keep you focused.
-
----
 
 ## 🤝 Contributing
 
